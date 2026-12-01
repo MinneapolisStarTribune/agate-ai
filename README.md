@@ -10,6 +10,8 @@ The current version focuses only supports locations, but the same techniques can
 
 Agate is currently in early development, but given early interest from some of our partners we've elected to work in the open. The code here is available under an MIT license.
 
+> **Availability:** This repository will stay public through at least January 2027. After that it may be made private. If you depend on it, fork or clone it before then; the MIT license lets you keep using your copy.
+
 ## Why "Agate?"
 
 [Agate](https://en.wikipedia.org/wiki/Agate_(typography)) is a typographical term that is often used as shorthand to refer to the pages of a newspaper that contain structured and tabular data, such as sports box scores, stock tables and legal notices.
@@ -1522,7 +1524,3 @@ Given an article like [this](https://www.startribune.com/weather-today-winter-st
   ]
 }
 ```
-
-## Questions?
-
-Ask Chase: chase.davis@startribune.com
